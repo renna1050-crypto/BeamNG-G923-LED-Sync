@@ -1,50 +1,52 @@
+Ecco la traduzione perfetta in inglese, formattata in Markdown e pronta da copiare e incollare nel tuo file README.md su GitHub:
+
 🏎️ BeamNG.drive G923 LED Sync Pro
-Un'applicazione leggera, intelligente e completamente invisibile per sincronizzare i LED RPM del volante Logitech G923 (e compatibili) con la telemetria di BeamNG.drive.
+A lightweight, smart, and completely invisible application to synchronize the RPM LEDs of the Logitech G923 steering wheel (and compatible models) with BeamNG.drive telemetry.
 
-A differenza di altri script basilari, questo tool è stato progettato per risolvere i glitch del motore fisico di BeamNG, calibrare la potenza marcia per marcia e funzionare in totale autonomia in background.
+Unlike other basic scripts, this tool was designed to fix BeamNG's physics engine glitches, calibrate the power band gear by gear, and run fully autonomously in the background.
 
-✨ Caratteristiche Principali
-🎨 Interfaccia Moderna: Design pulito in stile Frutiger Aero realizzato con CustomTkinter.
+✨ Main Features
+🎨 Modern Interface: Clean Frutiger Aero style design built with CustomTkinter.
 
-🌍 Multilingua: Supporto integrato per Italiano, Inglese, Spagnolo, Francese e Tedesco.
+🌍 Multi-language: Built-in support for Italian, English, Spanish, French, and German.
 
-🕵️ Modalità Sentinella: L'app si avvia in modo invisibile, spia i processi di Windows e si attiva automaticamente solo quando avvii BeamNG. Quando chiudi il gioco, si nasconde di nuovo consumando zero risorse.
+🕵️ Sentinel Mode: The app launches invisibly, monitors Windows processes, and activates automatically only when you start BeamNG. When you close the game, it hides again, consuming zero resources.
 
-🚀 Avvio con Windows: Si integra nel registro di sistema per avviarsi silenziosamente all'accensione del PC.
+🚀 Start with Windows: Integrates into the system registry to boot silently when you turn on your PC.
 
-⚙️ One-File Executable: Nessuna installazione o libreria richiesta. Il programma racchiude già la DLL ufficiale Logitech al suo interno in un singolo file .exe plug-and-play.
+⚙️ One-File Executable: No installation or libraries required. The program already packs the official Logitech DLL inside a single plug-and-play .exe file.
 
-🛠️ Cosa abbiamo migliorato (Anti-Glitch & Fix Fisici)
-Il motore fisico di BeamNG a volte invia dati "sporchi" (es. picchi di 40.000 RPM quando si inchioda ad altissima velocità o si fanno incidenti). Questa app include scudi logici avanzati:
+🛠️ What We Improved (Anti-Glitch & Physics Fixes)
+BeamNG's physics engine sometimes sends "dirty" data (e.g., 40,000 RPM spikes when braking hard at very high speeds or crashing). This app includes advanced logic shields:
 
-🛡️ Scudo Anti-Spike: Ignora i salti di giri irreali (es. +4000 RPM in 1 millisecondo) dovuti a crash fisici, blocchi delle ruote o cambi in retromarcia ad alta velocità.
+🛡️ Anti-Spike Shield: Ignores unrealistic RPM jumps (e.g., +4000 RPM in 1 millisecond) caused by physics crashes, wheel lock-ups, or high-speed reverse shifts.
 
-⚡ Fix Auto Elettriche: Le auto elettriche hanno picchi di coppia istantanei e assenza di marce che rompono i calcolatori normali. Il sistema si adatta automaticamente e si auto-resetta ogni volta che l'auto si ferma.
+⚡ Electric Vehicles Fix: EVs have instant torque spikes and no gears, which break normal calculators. The system adapts automatically and auto-resets every time the car comes to a complete stop.
 
-📊 Banda di Potenza Realistica (Marcia per Marcia): Invece di usare un limite globale del motore, il tool apprende dinamicamente il limite minimo e massimo per ogni singola marcia. In questo modo, i LED scalano in modo perfetto e progressivo anche nelle marce più alte!
+📊 Realistic Power Band (Gear by Gear): Instead of using a global engine limit, the tool dynamically learns the minimum and maximum limit for each individual gear. This way, the LEDs scale perfectly and progressively even in the highest gears!
 
-🚗 Rilevamento Cambio Veicolo: Rileva istantaneamente l'ID univoco del veicolo (premendo TAB o spawnando nuove auto) e azzera la calibrazione dei LED senza bisogno di toccare l'app.
+🚗 Vehicle Change Detection: Instantly detects the unique vehicle ID (by pressing TAB or spawning new cars) and resets the LED calibration without needing to touch the app.
 
-👻 Fix Segnali Fantasma: Se il gioco viene messo in pausa o crasha, il programma taglia istantaneamente la corrente ai LED del volante, evitando che rimangano bloccati sull'ultimo valore RPM.
+👻 Ghost Signal Fix: If the game is paused or crashes, the program instantly cuts power to the steering wheel LEDs, preventing them from getting stuck on the last RPM value.
 
-🎮 Come si usa
-Scarica l'eseguibile dalla sezione Releases.
+🎮 How to Use
+Download the executable from the Releases section.
 
-Aprilo (ti chiederà la lingua solo la primissima volta).
+Open it (it will ask for your language only the very first time).
 
-Attiva le spunte Modalità Sentinella e Avvio col PC.
+Check the Sentinel Mode and Start with PC boxes.
 
-Clicca su "Connetti" (o lascia fare alla Sentinella).
+Click "Connect" (or just let the Sentinel do it).
 
-Chiudi la finestra con la "X" (l'app si nasconderà in background).
+Close the window with the "X" (the app will hide in the background).
 
-Avvia BeamNG.drive e divertiti!
+Launch BeamNG.drive and enjoy!
 
-Nota per la calibrazione in gioco: Appena prendi un'auto nuova, dai una bella sgasata o tira un paio di marce. Il programma imparerà istantaneamente il limite del motore e adatterà i LED di conseguenza. Se fai un incidente assurdo e i LED si sballano, ti basta fermare l'auto completamente: il programma si ricalibrerà da solo!
+In-game calibration note: As soon as you get into a new car, give it a good rev or pull through a couple of gears. The program will instantly learn the engine limit and adapt the LEDs accordingly. If you have a crazy crash and the LEDs mess up, just bring the car to a complete stop: the program will recalibrate itself!
 
-💻 Requisiti
+💻 Requirements
 Windows 10/11
 
-Volante Logitech con LED RPM (G29, G920, G923)
+Logitech steering wheel with RPM LEDs (G29, G920, G923)
 
-BeamNG.drive con telemetria OutGauge attiva (di default è sulla porta 4444).
+BeamNG.drive with OutGauge telemetry enabled (default is port 4444).
