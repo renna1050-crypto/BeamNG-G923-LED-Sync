@@ -1,5 +1,3 @@
-Ecco la traduzione perfetta in inglese, formattata in Markdown e pronta da copiare e incollare nel tuo file README.md su GitHub:
-
 🏎️ BeamNG.drive G923 LED Sync Pro
 A lightweight, smart, and completely invisible application to synchronize the RPM LEDs of the Logitech G923 steering wheel (and compatible models) with BeamNG.drive telemetry.
 
